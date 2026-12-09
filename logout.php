@@ -13,6 +13,6 @@ session_destroy();
 <h1>
 <font size='5'>ログアウトしました</font>
 </h1>
-<p><a href='test.php'>質問一覧に戻る</a></p>
+<p><a href='questions.php'>質問一覧に戻る</a></p>
 </body>
 </html>

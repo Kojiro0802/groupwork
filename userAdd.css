@@ -1,0 +1,49 @@
+div.userAdd_input_area {
+    display: flex;
+    align-items: center;
+    /* 上下中央 */
+    height: 65vh;
+    /* 親要素の高さ */
+    justify-content: center;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.form-label {
+    width: 100px;
+    /* ラベル幅を揃える */
+    flex-shrink: 0;
+}
+
+.form-input {
+    flex: 1;
+    /* 残りの幅いっぱいに広げる */
+    padding: 6px 10px;
+}
+
+p.e-massage {
+    display: flex;
+    color: #f00;
+}
+
+p.back {
+    background-color: rgb(238, 90, 213);
+    border-radius: 4px;
+}
+
+p.back>a {
+    text-decoration: none;
+    display: block;
+    padding: 6px 12px;
+    color: #fff;
+}
