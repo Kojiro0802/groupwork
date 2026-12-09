@@ -1,0 +1,28 @@
+/*入力欄設定*/
+textarea {
+    margin-top: 15px;
+    padding: 24px;
+    width: 950px;
+    grid-row:"8";
+    column-span:"64";
+    font-size: 1.0rem;
+    font-family: inherit;
+    box-sizing: border-box;
+    resize: none;
+    line-height: 1.5;
+    overflow-y: auto;
+}
+.formaction {
+display: flex;
+    flex-direction: column; /* 上から順に縦並び */
+    align-items: center;    /* 中央揃え */
+    gap: 12px;              /* ボタン同士の間隔 */
+    margin-top: 0px;
+}
+
+.message-area {
+    min-height: 60px; /* メッセージが1行入る分の高さを常に確保 */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

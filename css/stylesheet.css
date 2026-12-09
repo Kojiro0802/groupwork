@@ -1,0 +1,96 @@
+/*ヘッダーの修飾*/
+.site-header {
+    background-color: #000000;/*背景色を黒にする*/
+    margin-left: 0;/*マージンの余白をなくす*/
+    padding-left: 0;/*パディングの余白をなくす*/
+    width: 100%;/*横幅いっぱいに広げる*/
+    border-bottom: 2px solid #333;/*念のため枠線を記載*/
+}
+
+/*サイトロゴの修飾*/
+.sitelogo{
+    font-size: 40px;/*文字サイズを大きくする*/
+    color:#ffffff;/*文字色を白にする*/
+}
+.white{
+    color:#ffffff;/*文字色を白にする*/
+}
+
+
+/* 左右の要素を端に配置し、中央にすっきり収めるためのコンテナ */
+.header-container {
+    max-width: 1200px;/* サイト全体の最大幅を設定 */
+    padding: 0px;/* 左右の余白をなくす */
+    height: 70px;/* ヘッダーの高さを設定 */
+    display: flex;/* フレックスボックスを使用 */
+    justify-content: space-between;/* コンテナの中身を左右に配置を分ける */
+    align-items: center;/* コンテナの中身を上下中央揃え */
+}
+
+/* メニューリスト（ul）のスタイル */
+.site-nav ul {
+    list-style: none;
+    display: flex;/* メニューを横並びにする */
+    gap: 30px;/* メニュー同士の間隔 */
+    margin: 0;/*マージンの余白をなくす*/
+    padding: 0;/*パディングの余白をなくす*/
+}
+
+/* メニューのリンク文字のスタイル */
+.site-nav a {
+    text-decoration: none;/*文字をデフォルトにする*/
+    color: #ffffff;/*文字色を白にする*/
+    font-size: 15px;/*文字サイズを大きくする*/
+    transition: color 0.3s;/* ホバー時に色を滑らかに変える */
+}
+
+/* マウスを乗せた時の色 */
+.site-nav a:hover {
+    color: #df030a;/*文字色を赤にする*/
+}
+
+.site-footer {
+    background-color: #000000;/*背景色を黒にする*/
+    width: 100%;/*横幅いっぱいに広げる*/
+    border-top: 2px solid #333;/*念のため枠線を記載*/
+        position: fixed;/*ページ最下部に固定*/
+    left: 0;/*左詰めにする*/
+    bottom: 0;/*下側の余白をなくす*/
+}
+
+/*コピーライトなどの修飾*/
+.copyandcaution{
+    border-top:1px solid #ffffff;/*フッター内で隔絶する*/
+    text-align: center;/*中央に揃える*/
+}
+
+/*フッターの修飾*/
+.footer-container {
+    max-width: 1200px;/* サイト全体の最大幅 */
+    padding: 0px;/* 左右の余白をなくす */
+    height: 70px;/* ヘッダーの高さを固定する */
+    display: flex;/* フレックスボックスを使用 */
+    justify-content: left; /*コンテナの中身を左右に配置を分ける */
+    align-items: center;/* コンテナの中身を上下中央揃え */
+    gap: 100px;
+}
+
+input {
+  width: 200px;
+  padding: 5px;
+  font-size: 18px;
+  border: 2px solid #a9a9a9; 
+}
+
+.btn{
+    background-color: #a9a9a9;
+    margin-top: 30px;
+    width: 210px;
+    padding: 5px;
+    border-radius: 3px;
+    transition: .3s ease-out;
+  }
+  body{
+    margin: 0;
+    padding-bottom: 180px;
+  }

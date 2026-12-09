@@ -1,0 +1,32 @@
+/* メインコンテンツを中央寄せ　*/
+.main-container{
+    max-width:  800px;
+    margin: 24px auto 120px; /* 左右AUTOで中央寄せ、下は固定フッター用に余白　*/
+    padding:  0 16px;
+}
+
+/*エラーメッセージ　（赤文字）*/
+.error-message{
+    color: #df030a;
+    font-weight: bold;
+    margin: 8px 0 12px;
+}
+/* 質問BOXと回答欄の見た目　*/
+.question-box{
+    margin-bottom:  20px;
+    padding: 12px 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.main-container textarea{
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding:10px;
+    font-size:16px;
+}
+.submit-area{
+    text-align:center;
+    margin-top: 16px;
+}

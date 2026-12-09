@@ -1,0 +1,44 @@
+/* 質問詳細画面に適用される設定 */
+html {
+    font-size: 16px;
+    font-family: serif;
+}
+
+body {
+    margin: 0;
+    background-color: #ffffff;
+}
+
+
+
+/* 質問詳細画面のページに適用-メイン */
+main {
+    max-width: 1200px;
+    margin: 30px auto 90px;
+    padding:30px 30px;
+    padding-bottom: 100px;
+}
+
+
+/* 質問・回答 */
+/* 質問・回答の枠 */
+.frame {
+  border: 1.5px solid #000000; /* 太さ 種類 色 */
+  padding: 15px;            /* 内側の余白 */
+  line-height: 1.0;
+
+}
+
+/* 質問・回答の文字サイズ */
+.QA-name{
+    font-weight: bold;
+    font-family: serif;
+}
+
+.QA-content{
+    font-size: 16px;
+}
+
+.QA-time{
+    font-size: 14px;
+}
